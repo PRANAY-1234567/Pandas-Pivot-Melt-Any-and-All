@@ -301,4 +301,5 @@ print(s.all())  # False
 
 **Conclusion:**
 
-These four Pandas functions are useful for data manipulation and analysis. `pivot()` and `melt()` help reshape DataFrames, while `any()` and `all()` help perform Boolean checks on Series and DataFrames.
+These four Pandas functions are useful for data manipulation and analysis.
+`pivot()` and `melt()` help reshape DataFrames, while `any()` and `all()` help perform Boolean checks on Series and DataFrames.
